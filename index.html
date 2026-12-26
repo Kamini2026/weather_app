@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeatherNow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>WeatherNow</h1>
+  </header>
+
+  <main>
+    <form class="search-form" id="search-form">
+      <label for="city-input">City name</label>
+      <div class="search-row">
+        <input type="text" id="city-input" placeholder="e.g. New Delhi" required>
+        <button type="submit">Search</button>
+      </div>
+    </form>
+
+    <section class="current-card">
+      <h2 class="current-city">New Delhi</h2>
+      <p class="current-icon" aria-hidden="true">🌤️</p>
+      <p class="current-temp">22°C</p>
+      <p class="current-condition">Mostly sunny</p>
+      <div class="current-details">
+        <p>Wind: <span class="current-wind">12 km/h</span></p>
+        <p>Humidity: <span class="current-humidity">58%</span></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>7-day forecast</h2>
+      <ul class="forecast-row">
+        <li class="forecast-card">
+          <h3 class="forecast-day">Mon</h3>
+          <p class="forecast-icon" role="img" aria-label="Sunny">☀️</p>
+          <p><span class="forecast-max">24°</span> <span class="forecast-min">11°</span></p>
+        </li>
+        <li class="forecast-card">
+          <h3 class="forecast-day">Tue</h3>
+          <p class="forecast-icon" role="img" aria-label="Mostly sunny">🌤️</p>
+          <p><span class="forecast-max">23°</span> <span class="forecast-min">10°</span></p>
+        </li>
+        <li class="forecast-card">
+          <h3 class="forecast-day">Wed</h3>
+          <p class="forecast-icon" role="img" aria-label="Cloudy">☁️</p>
+          <p><span class="forecast-max">20°</span> <span class="forecast-min">10°</span></p>
+        </li>
+        <li class="forecast-card">
+          <h3 class="forecast-day">Thu</h3>
+          <p class="forecast-icon" role="img" aria-label="Rain">🌧️</p>
+          <p><span class="forecast-max">18°</span> <span class="forecast-min">9°</span></p>
+        </li>
+        <li class="forecast-card">
+          <h3 class="forecast-day">Fri</h3>
+          <p class="forecast-icon" role="img" aria-label="Showers">🌦️</p>
+          <p><span class="forecast-max">19°</span> <span class="forecast-min">9°</span></p>
+        </li>
+        <li class="forecast-card">
+          <h3 class="forecast-day">Sat</h3>
+          <p class="forecast-icon" role="img" aria-label="Mostly sunny">🌤️</p>
+          <p><span class="forecast-max">22°</span> <span class="forecast-min">10°</span></p>
+        </li>
+        <li class="forecast-card">
+          <h3 class="forecast-day">Sun</h3>
+          <p class="forecast-icon" role="img" aria-label="Sunny">☀️</p>
+          <p><span class="forecast-max">23°</span> <span class="forecast-min">11°</span></p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

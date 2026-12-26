@@ -1,0 +1,97 @@
+/* Colours and spacing are defined once, then reused */
+:root {
+  --bg: #e8f1f8;
+  --card: #ffffff;
+  --text: #1d3146;
+  --muted: #546779;
+  --accent: #23679b;
+  --space: 1rem;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  padding: var(--space);
+}
+
+header { text-align: center; }
+
+main {
+  max-width: 48rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) * 1.5);
+}
+
+.search-row {
+  display: flex;
+  gap: var(--space);
+}
+
+input, button {
+  font: inherit;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--accent);
+}
+
+input {
+  flex: 1;          /* take all the free space */
+  min-width: 0;     /* allow shrinking on phones */
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+
+.current-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: calc(var(--space) * 2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.current-icon { font-size: 4rem; }
+.current-temp { font-size: 3.5rem; font-weight: 700; }
+.current-condition { color: var(--muted); }
+
+.current-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(var(--space) * 2);
+  margin-top: var(--space);
+}
+
+.forecast-row {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;   /* stretch goal: scroll on small screens */
+  margin-top: 0.5rem;
+}
+
+.forecast-card {
+  flex: 1 0 5.5rem;   /* grow, never shrink, start at 5.5rem */
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: var(--space) 0.5rem;
+  text-align: center;
+}
+
+.forecast-icon { font-size: 2rem; }
+.forecast-min { color: var(--muted); }
